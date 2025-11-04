@@ -1,4 +1,4 @@
-Mini Project 1: Python Quiz Web Application
+Python Quiz Web Application
 ===============================================================================================
 
 Description
