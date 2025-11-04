@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Welcome to Quiz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="quiz-container">
+    <div class="quiz-box">
+        <h2 class="quiz-title">Welcome to Python Quiz!</h2>
+        <div class="quiz-actions" style="justify-content:center;">
+            <a href="{{ url_for('start_quiz') }}" class="btn start-btn">Start Quiz</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>

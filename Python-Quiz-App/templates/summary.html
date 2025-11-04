@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Summary</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="quiz-container">
+    <div class="quiz-box">
+        <div class="top-actions" style="display:flex; justify-content:flex-end;">
+            <a href="{{ url_for('restart') }}" class="btn next-btn">Restart Quiz</a>
+        </div>
+
+        <h2 class="quiz-title">Summary of Your Answers</h2>
+
+        <div class="answers-list">
+            {% for q in all_questions %}
+            <div class="answer-card">
+                <p><strong>Q{{ q.no }}:</strong> {{ q.question }}</p>
+                <p><strong>Your Answer:</strong> {{ q.user or "No answer selected" }}</p>
+                <p><strong>Correct Answer:</strong> {{ q.correct }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+</body>
+</html>

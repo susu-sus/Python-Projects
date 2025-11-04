@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #e6fff0, #ffffff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+
+
+
+.btn {
+    padding: 10px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    display: inline-block;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to bottom, #e6fff0, #ffffff);
+}
+
+.quiz-box {
+    background: #f9fff9;
+    border: 2px solid #b7e4c7;
+    border-radius: 12px;
+    padding: 40px 60px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.start-btn {
+    background: #2d6a4f;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.start-btn:hover {
+    background: #1b4332;
+}
+
+.start-btn, .next-btn {
+    background: #2d6a4f;
+    color: white;
+}
+.start-btn:hover, .next-btn:hover {
+    background: #1b4332;
+}
+
+.prev-btn {
+    background: #b7e4c7;
+    color: #1b4332;
+}
+.prev-btn:hover {
+    background: #95d5b2;
+}
+
+.option-item {
+    background: #f6fff6;
+    border: 1px solid #b7e4c7;
+    border-radius: 8px;
+    padding: 12px 20px;
+    transition: all 0.2s ease;
+    display: block;
+    margin-bottom: 12px;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.option-item:hover {
+    background: #d4f5d4;
+}
+
+.answers-list {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.answer-card {
+    background: #ffffff;
+    border: 1px solid #b7e4c7;
+    border-radius: 10px;
+    padding: 15px;
+    line-height: 1.5;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}

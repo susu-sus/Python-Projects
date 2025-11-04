@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Page</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="quiz-container">
+    <div class="quiz-box">
+        <h2 class="quiz-title">Question {{ q_no }} / {{ total }}</h2>
+        <p class="question-text">{{ question.question }}</p>
+
+        {% with messages = get_flashed_messages() %}
+          {% if messages %}
+            <div class="error-message" style="color:red; margin-bottom:10px;">
+              {{ messages[0] }}
+            </div>
+          {% endif %}
+        {% endwith %}
+
+        <form method="post">
+            {% for option in question.options %}
+            <label class="option-item">
+                <input type="radio" name="answer" value="{{ option }}"
+                       {% if selected_answer == option %}checked{% endif %}>
+                {{ option }}
+            </label>
+            {% endfor %}
+
+            <div class="quiz-actions" style="margin-top:15px;">
+                {% if q_no > 1 %}
+                <button type="submit" name="action" value="previous" class="btn prev-btn">Previous</button>
+                {% endif %}
+
+                {% if q_no < total %}
+                <button type="submit" name="action" value="next" class="btn next-btn">Next</button>
+                {% else %}
+                <button type="submit" name="action" value="submit" class="btn next-btn">Submit</button>
+                {% endif %}
+            </div>
+        </form>
+    </div>
+</div>
+</body>
+</html>
